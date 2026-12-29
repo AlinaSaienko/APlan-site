@@ -1,9 +1,8 @@
 @font-face { font-family: Caveat; src: url(Caveat.ttf); font-weight: 400 700; font-display: swap; }
-:root { --page: #fff; --ink: #1B2130; --pen: #2747C7; --line: #E4E7EE; --wash: 1; }
-@media (prefers-color-scheme: dark) { :root { --page: #14171F; --ink: #ECEEF4; --pen: #9DB2FF; --line: #2C313D; --wash: .3; } }
+:root { color-scheme: light; --page: #fff; --ink: #1B2130; --pen: #2747C7; --line: #E4E7EE; }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--page); color: var(--ink); font: 17px/1.6 -apple-system, system-ui, sans-serif; position: relative; overflow-x: hidden; min-height: 100vh; }
-.wash { position: absolute; z-index: -1; opacity: var(--wash); pointer-events: none; }
+.wash { position: absolute; z-index: -1; pointer-events: none; }
 .one { width: 620px; left: max(-120px, calc(50% - 520px)); top: -60px; }
 .two { width: 460px; right: -210px; top: 420px; }
 header, main { max-width: 680px; margin: auto; padding: 0 24px; }
