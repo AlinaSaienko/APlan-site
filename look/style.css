@@ -1,0 +1,24 @@
+@font-face { font-family: Caveat; src: url(Caveat.ttf); font-weight: 400 700; font-display: swap; }
+:root { --page: #fff; --ink: #1B2130; --pen: #2747C7; --line: #E4E7EE; --wash: 1; }
+@media (prefers-color-scheme: dark) { :root { --page: #14171F; --ink: #ECEEF4; --pen: #9DB2FF; --line: #2C313D; --wash: .3; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--page); color: var(--ink); font: 17px/1.6 -apple-system, system-ui, sans-serif; position: relative; overflow-x: hidden; min-height: 100vh; }
+.wash { position: absolute; z-index: -1; opacity: var(--wash); pointer-events: none; }
+.one { width: 620px; left: max(-120px, calc(50% - 520px)); top: -60px; }
+.two { width: 460px; right: -210px; top: 420px; }
+header, main { max-width: 680px; margin: auto; padding: 0 24px; }
+header { display: flex; align-items: center; justify-content: space-between; padding-top: 24px; }
+nav { display: flex; gap: 8px; }
+header a { display: inline-flex; align-items: center; gap: 12px; min-height: 44px; padding: 0 4px; color: var(--ink); text-decoration: none; }
+.home { font: 700 28px Caveat, cursive; }
+.home img { border-radius: 10px; }
+main { padding-top: 56px; padding-bottom: 80px; }
+h1, h2 { font-family: Caveat, cursive; line-height: 1.1; text-wrap: balance; }
+h1 { font-size: clamp(48px, 11vw, 72px); margin: 0 0 40px; }
+h2 { font-size: 34px; margin: 44px 0 8px; }
+h3 { font-size: 17px; margin: 28px 0 2px; }
+p { margin: 0 0 14px; }
+a { color: var(--pen); overflow-wrap: anywhere; }
+a:focus-visible { outline: 2px solid var(--pen); outline-offset: 3px; border-radius: 4px; }
+.icon { width: .8em; height: .8em; vertical-align: -.08em; fill: none; stroke: var(--pen); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.big { display: block; padding: 16px 0; border-top: 1px solid var(--line); font-weight: 600; text-decoration: none; }
