@@ -1,5 +1,6 @@
 @font-face { font-family: Caveat; src: url(Caveat.ttf); font-weight: 400 700; font-display: swap; }
 :root { color-scheme: light; --page: #fff; --ink: #1B2130; --pen: #2747C7; --line: #E4E7EE; }
+@media (prefers-color-scheme: dark) { :root { color-scheme: dark; --page: #11141D; --ink: #F1F3F9; --pen: #B3C3FF; --line: #2C313D; } }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--page); color: var(--ink); font: 17px/1.6 -apple-system, system-ui, sans-serif; position: relative; overflow-x: hidden; min-height: 100vh; }
 .wash { position: absolute; z-index: -1; pointer-events: none; }
